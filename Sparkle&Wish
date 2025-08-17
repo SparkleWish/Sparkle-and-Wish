@@ -1,0 +1,9 @@
+sparkle-and-wish/
+ ├── index.html
+ ├── package.json
+ ├── vite.config.js
+ └── src/
+     ├── App.jsx
+     ├── App.css
+     ├── index.jsx
+     └── index.css
